@@ -3,8 +3,7 @@ import ExencialWealthAdvisorsLogo from '/src/assets/exencial-wealth-advisors-log
 import CryptoMiningEngineerLogo from '/src/assets/crypto-mining-engineer-logo.png'
 import ShellBlackLogo from '/src/assets/shellblack_com_llc_logo.jpg'
 import AGMSLogo from '/src/assets/agms-logo.png';
-import FullStackDeveloperLogo from '/src/assets/full-stack-developer-logo.jpg';
-import FrontendDeveloperLogo from '/src/assets/frontend-developer-logo.png';
+import DeveloperLogo from '/src/assets/developer-logo.jpg';
 
 const Experience = () => {
     const myWorkExperience = [
@@ -74,7 +73,7 @@ const Experience = () => {
         },
         {
             company: 'Independent Contractor',
-            companyLogo: FullStackDeveloperLogo,
+            companyLogo: DeveloperLogo,
             role: 'Full Stack Developer',
             startDate: 'Apr 2012',
             endDate: 'Oct 2013',
@@ -82,7 +81,7 @@ const Experience = () => {
         },
         {
             company: 'Independent Contractor',
-            companyLogo: FrontendDeveloperLogo,
+            companyLogo: DeveloperLogo,
             role: 'Frontend Developer',
             startDate: 'May 2011',
             endDate: 'Apr 2012',
