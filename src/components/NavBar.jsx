@@ -5,10 +5,6 @@ const NavBar = (props) => {
       url: 'https://blog.jasonniebauer.com'
     },
     {
-      title: 'About',
-      url: '#about',
-    },
-    {
       title: 'GitHub',
       url: 'https://github.com/jasonniebauer'
     },
@@ -22,7 +18,6 @@ const NavBar = (props) => {
     <a
       key={link.title}
       href={link.url}
-      onClick={link.title === 'About' ? props.showAboutSection : null}
     >{link.title}</a>
   );
 

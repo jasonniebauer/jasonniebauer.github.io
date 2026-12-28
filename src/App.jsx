@@ -8,21 +8,10 @@ import Footer from './components/Footer.jsx';
 import './App.css';
 
 const App = () => {
-  const [isAboutRevealed, setAboutSectionReveal] = useState(false);
-
-  const handleAboutSectionReveal = () => {
-    if (!isAboutRevealed) {
-      setAboutSectionReveal(!isAboutRevealed);
-    }
-  }
-
   return (
     <div className="container">
-      <NavBar showAboutSection={handleAboutSectionReveal} />
-      <About
-        isAboutSectionVisible={isAboutRevealed}
-        showAboutSection={handleAboutSectionReveal}
-      />
+      <NavBar />
+      <About />
       {/* <Projects /> */}
       <Skills />
       <Experience />
