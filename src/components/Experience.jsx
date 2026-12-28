@@ -11,7 +11,7 @@ const Experience = () => {
             company: 'University of Arkansas',
             companyLogo: UniversityofArkansasLogo,
             role: 'Salesforce Administrator & Data Analyst IV',
-            startDate: 'May 2026',
+            startDate: 'Apr 2026',
             endDate: 'Present',
             id: 0
         },
