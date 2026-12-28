@@ -51,7 +51,7 @@ const Experience = () => {
             id: 4
         },
         {
-            company: 'Small-Scale Cryptocurrency Mining Farm',
+            company: 'Cryptocurrency Mining Farm',
             companyLogo: CryptoMiningEngineerLogo,
             role: 'Crypto Mining Engineer',
             startDate: 'Oct 2017',
