@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import NavBar from './components/NavBar.jsx';
 import About from './components/About.jsx';
-import Projects from './components/Projects.jsx';
+// import Projects from './components/Projects.jsx';
 import Skills from './components/Skills.jsx';
 import Experience from './components/Experience.jsx';
 import Footer from './components/Footer.jsx';
@@ -23,7 +23,7 @@ const App = () => {
         isAboutSectionVisible={isAboutRevealed}
         showAboutSection={handleAboutSectionReveal}
       />
-      <Projects />
+      {/* <Projects /> */}
       <Skills />
       <Experience />
       <Footer />
