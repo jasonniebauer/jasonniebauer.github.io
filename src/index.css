@@ -3,7 +3,7 @@
 }
 body {
     margin: 0;
-    font-family: "Inter", -apple-system, system-ui, BlinkMacSystemFont, sans-serif;
+    font-family: "Outfit", -apple-system, system-ui, BlinkMacSystemFont, sans-serif; /* "Inter" as second choice font */
     font-optical-sizing: auto;
     font-style: normal;
     background: #FFFFFF;
