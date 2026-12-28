@@ -87,8 +87,9 @@ ol, ul {
     font-weight: 600;
     line-height: 1.25;
     margin-bottom: 0.25rem;
-    display: flex;
-    align-items: center;
+}
+.work-experience-company-small {
+    font-size: 12px;
 }
 .work-experience-role {
     font-size: 12px;

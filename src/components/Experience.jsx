@@ -1,5 +1,5 @@
 import UniversityofArkansasLogo from '/src/assets/university_of_arkansas_sam_m_walton_college_of_business_logo.jpg'
-import ExencialWealthAdvisorsLogo from '/src/assets/exencial-wealth-advisors-logo.jpg'
+import SavantWealthAdvisorsLogo from '/src/assets/savant-wealth-management-logo.jpg'
 import CryptoMiningEngineerLogo from '/src/assets/crypto-mining-engineer-logo.png'
 import ShellBlackLogo from '/src/assets/shellblack_com_llc_logo.jpg'
 import AGMSLogo from '/src/assets/agms-logo.png';
@@ -25,7 +25,8 @@ const Experience = () => {
         },
         {
             company: 'Exencial Wealth Advisors',
-            companyLogo: ExencialWealthAdvisorsLogo,
+            acquired: 'Savant Wealth Management',
+            companyLogo: SavantWealthAdvisorsLogo,
             role: 'Project Manager & Sr. Salesforce Administrator',
             startDate: 'Jun 2021',
             endDate: 'Jan 2023',
@@ -33,7 +34,8 @@ const Experience = () => {
         },
         {
             company: 'Exencial Wealth Advisors',
-            companyLogo: ExencialWealthAdvisorsLogo,
+            acquired: 'Savant Wealth Management',
+            companyLogo: SavantWealthAdvisorsLogo,
             role: 'Platform Services Developer',
             startDate: 'Feb 2020',
             endDate: 'May 2021',
@@ -41,7 +43,8 @@ const Experience = () => {
         },
         {
             company: 'Exencial Wealth Advisors',
-            companyLogo: ExencialWealthAdvisorsLogo,
+            acquired: 'Savant Wealth Management',
+            companyLogo: SavantWealthAdvisorsLogo,
             role: 'Full Stack Web Developer',
             startDate: 'Feb 2019',
             endDate: 'Jan 2020',
@@ -94,7 +97,16 @@ const Experience = () => {
             <img src={experience.companyLogo} className="work-experience-company-logo" />
             <div className="work-experience-inner-wrapper">
                 <div className="work-experience-company-and-date">
-                    <p className="work-experience-company">{experience.company}</p>
+                    <p className="work-experience-company">{experience.company}
+                        {experience.acquired && (
+                        <>
+                            <br />
+                            <span className="work-experience-company-small">
+                                Acquired by {experience.acquired}
+                            </span>
+                        </>
+                        )}
+                    </p>
                     <p className="work-experience-dates">{experience.startDate} - {experience.endDate}</p>
                 </div>
                 <p className="work-experience-role">{experience.role}</p>
